@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EEST N°5 "Galileo Galilei" - General San Martín</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            background-color: transparent;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #1e3c72;
+        }
+
+        .school-name {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .school-motto {
+            font-size: 1.2em;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.5em;
+            text-decoration: none;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #333;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #555;
+        }
+
+        /* Main Content Styles */
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        .welcome-image {
+            width: 100%;
+            max-width: 300px;
+            height: 300px;
+            background-color: #ddd;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            color: #666;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .gallery-item {
+            background-color: #ddd;
+            height: 200px;
+            width: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #1e3c72;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #2a5298;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .school-name {
+                font-size: 1.8em;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav ul li a {
+                text-align: center;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo"> <img src="logo galileo.png" width="200"></div>
+            <h1 class="school-name">EEST N°5 "Galileo Galilei"</h1>
+            <p class="school-motto">"Formando futuros con ciencia y tecnología"</p>
+            <div class="contact-info">
+                <p>Dirección: Av. Eva Perón (121) N° 4541(entre Jose Hernandez(110) y Chacabuco(108)), General San Martín, Buenos Aires, Argentina</p>
+                <p>Teléfono: (011) 6080 2589 | Email: info@galileo.edu.ar</p>
+            </div>
+            <div class="social-links">
+                <a href="#">📘</a>
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+    </header>
+ <script src="script.js"></script>
+<button onclick="alert(hola)">haz click</button>
+
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#historia">Reseña Histórica</a></li>
+            <li><a href="#oferta">Oferta Educativa</a></li>
+            <li><a href="#galeria">Imágenes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Sección de Bienvenida -->
+        <section id="inicio">
+            <h2>¡Bienvenidos a nuestra escuela!</h2>
+            <p>El EEST N°5 "Galileo Galilei" les da la bienvenida a estudiantes, docentes y visitantes. Nuestra institución se dedica a formar profesionales técnicos altamente calificados, con un enfoque educativo basado en la ciencia y la tecnología.</p>
+            <p>Nuestra misión es promover la formación de personas íntegras, participes y activas en la sociedad a la que pertenecen, que aspiran al perfeccionamiento profesional y a la educación permanente.</p>
+            <div class="welcome-image"><img src="galileoynico.jpg" width="300" ></div>
+        </section>
+
+        <!-- Reseña Histórica -->
+        <section id="historia">
+            <h2>Reseña Histórica</h2>
+            <p>La Escuela nació en 1985 por una necesidad en la zona, ante una mayor demanda de parte del alumnado por ingresar a la Educación Técnica y la falta de vacantes en las escuelas del partido. Así, por medio de la resolución N°674 del ya desaparecido Consejo Nacional de Educación Técnica (CONET) nació nuestra Escuela, con el nombre de Escuela de Educación Técnica N°3 (ENET N°3). Formada en un predio que no estaba pensado para ser Escuela, contó en un principio con 3 aulas, una oficina de secretaría, sala de profesores y 2 baños. Otras escuelas donaron los pizarrones, algunos elementos didácticos y bancos sobrantes. Los primeros alumnos fueron aquellos que no resultaron favorecidos en los sorteos de las escuelas técnicas de la zona, aceptaron el desafío de estudiar mientras construían su propia escuela, siendo también partícipes las familias. Algunos de los padres inclusive han fundado la Cooperadora. De a poco y entre todos, se fue logrando construir un ambiente adecuado para el estudio «Para nosotros la escuela es nuestra segunda casa porque la construimos nosotros también.</p>
+            <p>A lo largo de su historia, la institución ha formado a miles de técnicos que hoy ocupan posiciones destacadas en diversos sectores industriales y tecnológicos. Hitos importantes incluyen la inauguración de nuevos talleres, la incorporación de tecnologías de vanguardia y la obtención de diversas certificaciones de calidad.</p>
+            <div class="gallery">
+                <div class="gallery-item"><img src="galileo.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="escuela.jpg" width="300"></div>  
+            </div>
+        </section>
+
+        <!-- Oferta Educativa -->
+        <section id="oferta">
+            <h2>Oferta Educativa</h2>
+            <p>Ofrecemos diversas carreras técnicas orientadas a las demandas del mercado laboral actual:</p>
+            <ul>
+                <li><strong>Técnico en Informática</strong> - Formación en programación, redes y soporte técnico.</li>
+                <li><strong>Técnico en Programacion</strong> - Interpretar especificaciones de diseño o requisitos de las asignaciones a programar.</li>
+                <li><strong>Técnico en multimedios</strong> - Conocer y aplicar las técnicas de producción y edición de textos mediáticos.</li>
+            </ul>
+            <p><strong>Requisitos de inscripción:</strong> Certificado de educación secundaria completa, DNI, y entrevista personal.</p>
+            <p><strong>Modalidades de cursado:</strong> Turno mañana y tarde, con posibilidad de cursar en formato dual (educación + trabajo).</p>
+            <div class="gallery">
+                <div class="gallery-item"><img src="infor.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="multi.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="prog.jpg" width="200" ></div>
+            </div>
+        </section>
+
+        <!-- Galería de Imágenes -->
+        <section id="galeria">
+            <h2>Galería de Imágenes</h2>
+            <div class="gallery">
+                <div class="gallery-item"><img src="innovaciones.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="aula.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="taller.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="morsas.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="evento.jpg" width="200" ></div>
+                <div class="gallery-item"><img src="deporte.jpg" width="200" ></div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div>
+                    <h3>Formulario de Contacto</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+                <div>
+                    <h3>Datos de Contacto</h3>
+                    <p><strong>Dirección:</strong> Av. Eva Perón (121) N° 4541
+                        (entre Jose Hernandez(110) y Chacabuco(108))
+                        Villa Bonich – General San Martín Buenos Aires</p>
+                    <p><strong>Teléfono:</strong> 6080 2589</p>
+                    <p><strong>Email:</strong> info@galileo.edu.ar</p>
+                    <p><strong>Horarios de atención:</strong> Lunes a Viernes de 8:00 a 17:00</p>
+                    <div style="background-color: #ddd; height: 300px; display: flex; align-items: center; justify-content: center; border-radius: 10px; margin-top: 20px;">
+                        <iframe <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13141.419786987934!2d-58.58931809663774!3d-34.56988429461887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb9ebb51c7879%3A0x3b78e67d33509bd5!2sEscuela%20de%20Educaci%C3%B3n%20Secundaria%20T%C3%A9cnica%20N%C2%B0%205%20%22Galileo%20Galilei%22!5e0!3m2!1ses!2sar!4v1758059653379!5m2!1ses!2sar" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 EEST N°5 "Galileo Galilei". Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> | 
+                <a href="#">Instagram</a> | 
+                <a href="#">Twitter</a>
+            </div>
+            <p>Gracias por visitarnos. ¡Te invitamos a conocer más sobre nuestra escuela!</p>
+        </div>
+    </footer>
+</body>
+</html>
